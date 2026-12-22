@@ -7,6 +7,7 @@ Independent professional development in AI security, building on professional pe
 ## Portfolio
 - [Model security audit framework](model-security/audit-framework.md) — working assessment checklist.
 - [Model assessment exercise](model-security/assessment-example.md) — training case study.
+- [Enigmancer 2.0](research/enigmancer-2/README.md) — hands-on AI security challenge case study.
 - [Project Rachel](research/project-rachel/README.md) — preliminary, sanitized behavioral research.
 - [Evaluation methodology](evaluation-tools/README.md) — planned controlled evaluation capability.
 - [Tool assessment rubric](tool-assessments/README.md) — proposed comparative evaluation criteria.
